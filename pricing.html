@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Membership</title>
+    <link rel="stylesheet" href="style.css">
+
+   <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+  <style>
+    body {
+      background-color: #f8f9fc;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .custom-toggler {
+  width: 30px;
+  height: 24px;
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 0;
+  z-index: 1001;
+}
+
+.bar {
+  display: block;
+  position: absolute;
+  height: 3px;
+  width: 100%;
+  background-color: #000;
+  border-radius: 2px;
+  opacity: 1;
+  transition: all 0.3s ease-in-out;
+}
+
+.top-bar {
+  top: 0;
+}
+
+.middle-bar {
+  top: 10px;
+}
+
+.bottom-bar {
+  bottom: 0;
+}
+
+/* Active (cross) state */
+.custom-toggler.active .top-bar {
+  transform: rotate(45deg);
+  top: 10px;
+}
+
+.custom-toggler.active .middle-bar {
+  opacity: 0;
+}
+
+.custom-toggler.active .bottom-bar {
+  transform: rotate(-45deg);
+  bottom: 10px;
+}
+
+
+    .abtus{
+            background: #462F77;
+            color: aliceblue;
+        }
+    
+        .navbar-nav .nav-link {
+      padding: 0 15px;
+      font-weight: 500;
+      color: #000;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #6f42c1;
+    }
+
+    .btn-login {
+      background-color: #f5f0ff;
+      color: #6f42c1;
+      font-weight: 500;
+      border: none;
+    }
+
+    .btn-signup {
+      background-color: #8000ff;
+      color: white;
+      font-weight: 500;
+      border: none;
+    }
+
+    .btn-login:hover,
+    .btn-signup:hover {
+      opacity: 0.9;
+      background-color: burlywood;
+    }
+
+
+      @media (max-width: 1200px) {
+   .navbar-nav .nav-link {
+   font-size: 13px;
+    }
+    }
+
+
+    @media (max-width: 991px) {
+      .navbar-collapse {
+        background-color: #fff;
+        padding: 1rem;
+      }
+
+       .navbar-nav .nav-link {
+   font-size: 15px;
+    }
+
+      .btns-mobile {
+        margin-top: 1rem;
+        gap: 20px;
+      }
+    } 
+
+    .pricing-section {
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .pricing-card {
+      border-radius: 16px;
+      padding: 30px;
+      transition: all 0.3s ease;
+      background-color: #ffffff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    .pricing-title {
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .pricing-price {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin: 10px 0;
+    }
+
+    .pricing-price span {
+      font-size: 0.9rem;
+      color: gray;
+    }
+
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+      margin-top: 20px;
+    }
+
+    .feature-list li::before {
+      content: "✔️";
+      margin-right: 10px;
+      color: #8000ff;
+    }
+
+    .btn-purple {
+      background-color: #8000ff;
+      color: white;
+      border: none;
+    }
+
+    .btn-purple:hover {
+      background-color: #6900cc;
+    }
+
+    .highlight-card {
+      background-color: #8000ff;
+      color: white;
+    }
+
+    .highlight-card .feature-list li::before {
+      color: white;
+    }
+
+    .highlight-card .btn {
+      background-color: white;
+      color: #8000ff;
+    }
+
+    .highlight-card .btn:hover {
+      background-color: #eaeaea;
+    }
+
+    
+  @media (max-width: 1200px) {
+.support h5{
+  font-size: medium;
+}
+
+.support p{
+  font-size: small;
+  }
+  }
+
+  @media (max-width: 768px) {
+
+.support img{
+ display: flex;
+}
+
+.support{
+  text-align: center;
+  gap: 20px;
+}
+  }
+
+  </style>
+</head>
+<body>
+
+
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container">
+       <a class="navbar-brand fw-bold" href="index.html"><img src="/new/assets/resources/logowithoutbg.png" class="img-fluid" style="max-width: 80px;" alt="logi_image"></a><h1 class="logo-text mt-3" title="All India Drivers Munetra Kazhagam">AIDRMK</h1>
+      <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+  <span class="bar top-bar"></span>
+  <span class="bar middle-bar"></span>
+  <span class="bar bottom-bar"></span>
+</button>
+
+      
+      <div class="collapse navbar-collapse justify-content-between " id="navbarNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="benifits.html">Benefits</a></li>
+          <li class="nav-item"><a class="nav-link" href="govtscheme.html">Government Scheme</a></li>
+          <li class="nav-item"><a class="nav-link" href="legalissue.html">Legal issue</a></li>
+          <li class="nav-item"><a class="nav-link" href="pricing.html">Membership</a></li>
+          <li class="nav-item"><a class="nav-link" href="contactus.html">Contact Us</a></li>
+        </ul>
+        <div class="d-none d-lg-flex gap-2">
+          <a href="login.php"><button class="btn btn-login px-4">Login</button></a>
+          <a href="signin.php"><button class="btn btn-signup px-4">Sign up</button></a>
+        </div>
+       
+        <div class="d-lg-none btns-mobile ">
+          <a href="login.php"><button class="btn btn-login w-50">Login</button></a>
+          <a href="signin.php"><button class="btn btn-signup w-50">Sign up</button></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+
+   <div class="abtus text-center p-4 ">
+        <h2>Membership</h2>
+        <p>Home > Membership</p>
+   </div>
+
+
+<section class="pricing-section">
+  <div class="container">
+    <h2 class="fw-bold">Choose Your Membership Plan</h2>
+    <p class="text-muted mb-5">Choose a plan that’s right for you</p>
+    <div class="row justify-content-center text-left g-4">
+
+      <!-- Annual Plan -->
+      <div class="col-md-6 col-lg-4">
+        <div class="pricing-card">
+          <h5 class="pricing-title">Annual Membership</h5>
+          <p class="text-muted">Ideal for individuals who need quick access to basic features.</p>
+          <div class="pricing-price">₹500 <span>/ year</span></div>
+          <button class="btn btn-purple w-100 mt-3">Get Started Now</button>
+          <ul class="feature-list mt-4">
+            <li>Access all union welfare schemes</li>
+            <li>Legal support & representation</li>
+            <li>Join an active driver community</li>
+            <li>Get industry updates & policy news</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Lifetime Plan -->
+      <div class="col-md-6 col-lg-4">
+        <div class="pricing-card highlight-card">
+          <h5 class="pricing-title">Lifetime Membership</h5>
+          <p>Ideal for individuals who need long-term benefits.</p>
+          <div class="pricing-price">₹5,000 <span style="color: #eaeaea;">(one-time)</span></div>
+          <button class="btn w-100 mt-3">Get Started Now</button>
+          <ul class="feature-list mt-4">
+            <li>Access all union welfare schemes</li>
+            <li>Legal support & representation</li>
+            <li>Join an active driver community</li>
+            <li>Get industry updates & policy news</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  <div class="text-center p-5 ">
+    <h2 class="fw-bold">Support for Every Type of Driver</h2>
+    <p class="opacity-75">No matter what you drive — we're here for you. </p>
+  </div>    
+
+<div class="container p-2 ">
+  <div class="d-flex flex-wrap flex-lg-row support">
+    <div class="col-lg-3 col-md-6 col-sm-10 col-12 mx-auto">
+      <img class="img-fluid mx-auto" src="/assets/resources/About Us/mdi_truck-outline.png" alt="">
+      
+      <h5>Truck Drivers</h5>
+
+      <p>Long-route support, toll/legal aid, road <br> safety training.</p>
+
+    </div>
+    <div class="col-lg-3 col-md-6 col-sm-10 col-12 mx-auto  ">
+      <img class="img-fluid mx-auto" src="/assets/resources/About Us/uil_taxi.png" alt="">
+      
+      <h5>Taxi & Cab Drivers</h5>
+
+      <p>City regulations, digital platform issues, welfare schemes.</p>
+
+    </div>
+
+    <div class="col-lg-3 col-md-6 col-sm-10 col-12 mx-auto">
+      <img class="img-fluid mx-auto" src="/assets/resources/About Us/hugeicons_taxi.png" alt="">
+      
+      <h5>Auto—Riksha Drivers</h5>
+
+      <p>Permit help, police-related concerns, <br> union support.</p>
+
+    </div>
+    <div class="col-lg-3 col-md-6 col-sm-10 col-12 mx-auto">
+      <img class="img-fluid mx-auto" src="/assets/resources/About Us/solar_bus-line-duotone.png" alt="">
+      
+      <h5>Private & Bus Drivers</h5>
+
+      <p>Route permissions, group insurance, legal assistance.</p>
+
+    </div>
+  </div>
+</div>
+
+<footer class="bg-dark text-white pt-5 mt-5 pb-4 
+  <div class="container text-md-left">
+    <div class="d-flex flex-wrap flex-lg-row text-md-left">
+      
+      <!-- Company Info -->
+      <div class="col-md-4 col-lg-4 col-xl-4 p-4 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold">
+          <img src="/new/assets/resources/logowithoutbg.png" class="icon11 me-2" alt=""> AIDRMK
+        </h5>
+        <p class="" style="font-size: 14px;">
+           All India Drivers Munetra Kazhagam
+At All India Drivers Munetra Kazhagam (AIDRMK), we are dedicated to enriching the lives and livelihoods of India's hardworking drivers. Our mission is deeply rooted in the inspiring words of the late Dr. A.P.J. Abdul Kalam.
+
+        </p>
+        <div class="mt-3">
+          <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-white me-3"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div class="col-md-2 col-lg-2 col-xl-2  mx-auto mt-3 serv">
+        <h6 class=" mb-4 font-weight-bold">Service</h6>
+        <!-- <p><a href="#" class="text-white text-decoration-none" style="font-size: 12px;">Website Development</a></p>
+        <p><a href="#" class="text-white text-decoration-none" style="font-size: 12px;">Digital Marketing</a></p> -->
+                <p><a href="/new/benifits.html" class="text-white text-decoration-none" style="font-size: 12px;">Benefits</a></p>
+        <p><a href="/new/govtscheme.html" class="text-white text-decoration-none" style="font-size: 12px;">Government Scheme</a></p>
+       <p><a href="/new/legalissue.html" class="text-white text-decoration-none" style="font-size: 12px;">Legal issue</a></p>
+      </div>
+
+      <!-- Pages -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3 pages">
+        <h6 class=" mb-4 font-weight-bold">Pages</h6>
+        <p><a href="index.html" class="text-white text-decoration-none" style="font-size: 12px;">Home it work</a></p>
+        <p><a href="about.css" class="text-white text-decoration-none" style="font-size: 12px;">About us</a></p>
+        <p><a href="#" class="text-white text-decoration-none" style="font-size: 12px;">Blog</a></p>
+        <p><a href="contactus.html" class="text-white text-decoration-none" style="font-size: 12px;">Contact us</a></p>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-2 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h6 class="mb-4 font-weight-bold">Contact</h6>
+      <p style="font-size: 12px;"><span><i class="fas fa-phone-alt me-2"></i></span>Cell :9841069775, Office: 044-22470011</p>
+        <p style="font-size: 12px;"><i class="fas fa-envelope me-2"></i>allindiadrivers@gmail.com</p>
+        <p style="font-size: 12px;"><i class="fas fa-map-marker-alt me-2"></i>No.30, Medavakkam Main Road, Keelkattalai, Chennai 600 117.
+</p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+</body>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+   <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const toggler = document.querySelector(".custom-toggler");
+    const collapse = document.getElementById("navbarNav");
+
+    toggler.addEventListener("click", function () {
+      this.classList.toggle("active");
+    });
+
+    // Optional: reset when nav collapses
+    collapse.addEventListener("hidden.bs.collapse", function () {
+      toggler.classList.remove("active");
+    });
+  });
+</script>
+</html>

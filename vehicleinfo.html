@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vehicle Information</title>
+    <link rel="stylesheet" href="style.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #f4eaff;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    .navbar {
+      background-color: #fff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    }
+
+       .boxy{
+      position: relative;
+      top: 100px;  
+    }
+
+    .btn-signup {
+      background-color: #8000ff;
+      color: #fff;
+      font-weight: 500;
+      border-radius: 8px;
+      padding: 6px 16px;
+    }
+
+
+    .stepper-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .circle {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: #e0d1ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #000;
+      font-weight: bold;
+    }
+
+    .circle.active {
+      background-color: #a100ff;
+      color: white;
+    }
+
+    .line {
+      height: 2px;
+      width: 30px;
+      background-color: #ccc;
+      margin: 0 5px;
+    }
+
+    .form-section {
+      max-width: 500px;
+      margin: 30px auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .form-control, .form-select {
+      border-radius: 8px;
+    }
+
+    .form-label {
+      font-weight: 500;
+    }
+
+    .btn-submit {
+      background-color: #a100ff;
+      color: white;
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+
+    @media (max-width: 576px) {
+      .top-bar {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .stepper-container {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+    <nav class="navbar navbar-light px-4 py-3">
+    <div class="container-fluid">
+         <a class="navbar-brand fw-bold" href="index.html"><img src="/new/assets/resources/logowithoutbg.png" class="img-fluid" style="max-width: 80px;" alt="logi_image"></a><h1 class="logo-text mt-3" title="All India Drivers Munetra Kazhagam">AIDRMK</h1>
+      <a href="#" class="btn btn-signup">Sign up</a>
+    </div>
+  </nav>
+
+  <!-- Stepper -->
+  <div class="stepper-container">
+    <div class="step">
+      <div class="circle active">✔</div>
+    </div>
+    <div class="line"></div>
+    <div class="step">
+      <div class="circle active">✔</div>
+    </div>
+    <div class="line"></div>
+    <div class="step">
+      <div class="circle active">✔</div>
+    </div>
+    <div class="line"></div>
+    <div class="step">
+      <div class="circle active">✔</div>
+    </div>
+  </div>
+
+  <!-- Vehicle Information Form -->
+  <div class="form-section">
+    <h4 class="fw-bold mb-3">Vehicle Information</h4>
+
+    <form>
+      <div class="mb-3">
+        <label for="driverType" class="form-label">Driver Type</label>
+        <select class="form-select" id="driverType">
+          <option selected>Truck Driver</option>
+          <option>Delivery Driver</option>
+          <option>Taxi Driver</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label for="ownership" class="form-label">Vehicle ownership</label>
+        <select class="form-select" id="ownership">
+          <option selected>Own</option>
+          <option>Rented</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label for="vehicleNumber" class="form-label">If Own Vehicle - Vehicle Number</label>
+        <input type="text" class="form-control" id="vehicleNumber" placeholder="" />
+      </div>
+
+      <p class="text-muted small">
+        By clicking Register, you agree to the Terms and Conditions & Privacy Policy
+      </p>
+
+      <button type="submit" class="btn btn-submit"><a href="success.html" style="color: #fff; text-decoration: none;">Submit Application</a></button>
+    </form>
+  </div>
+
+</body>
+</html>

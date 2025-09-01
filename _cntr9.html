@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Benifits</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <style>
+    body {
+      background-color: #f8f9fc;
+      font-family: 'Segoe UI', sans-serif;
+    }
+ h3 {
+      color: #222;
+    }
+
+    .section-title {
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 25px;
+      margin-bottom: 10px;
+      position: relative;
+    }
+.icon11{
+  width: 40px;height:40px;
+  margin-bottom: 12px;
+}
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 2px;
+      background-color: #007bff;
+      margin-top: 5px;
+    }
+
+    ul.custom-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul.custom-list li::before {
+      content: '»';
+      color: #007bff;
+      font-weight: bold;
+      margin-right: 8px;
+    }
+
+    ul.custom-list li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+ 
+    .custom-toggler {
+      width: 30px;
+      height: 24px;
+      position: relative;
+      border: none;
+      background: transparent;
+      padding: 0;
+      z-index: 1001;
+    }
+
+    .bar {
+      display: block;
+      position: absolute;
+      height: 3px;
+      width: 100%;
+      background-color: #000;
+      border-radius: 2px;
+      opacity: 1;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .top-bar {
+      top: 0;
+    }
+
+    .middle-bar {
+      top: 10px;
+    }
+
+    .bottom-bar {
+      bottom: 0;
+    }
+
+    /* Active (cross) state */
+    .custom-toggler.active .top-bar {
+      transform: rotate(45deg);
+      top: 10px;
+    }
+
+    .custom-toggler.active .middle-bar {
+      opacity: 0;
+    }
+
+    .custom-toggler.active .bottom-bar {
+      transform: rotate(-45deg);
+      bottom: 10px;
+    }
+
+
+    .abtus {
+      background: #462F77;
+      color: aliceblue;
+    }
+
+    .navbar-nav .nav-link {
+      padding: 0 15px;
+      font-weight: 500;
+      color: #000;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #6f42c1;
+    }
+
+    .btn-login {
+      background-color: #f5f0ff;
+      color: #6f42c1;
+      font-weight: 500;
+      border: none;
+    }
+
+    .btn-signup {
+      background-color: #8000ff;
+      color: white;
+      font-weight: 500;
+      border: none;
+    }
+
+    .btn-login:hover,
+    .btn-signup:hover {
+      opacity: 0.9;
+      background-color: burlywood;
+    }
+
+
+    .scheme-tab .nav-link {
+      border-radius: 8px 0 0 8px;
+      color: #333;
+      background-color: #fff;
+    }
+
+    .scheme-tab .nav-link.active {
+      background-color: #8000ff;
+      color: #fff;
+    }
+
+    .list-group-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border: 1px solid #eee;
+      margin-bottom: 10px;
+      border-radius: 10px;
+    }
+
+    .list-group-item i {
+      color: #8000ff;
+    }
+
+    .tab-title {
+      background-color: #f4eaff;
+      color: #8000ff;
+      font-weight: 600;
+      padding: 10px 15px;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 767.98px) {
+      .scheme-tab {
+        flex-direction: row !important;
+        gap: 10px;
+      }
+
+      .scheme-tab .nav-link {
+        width: 100%;
+        text-align: center;
+        border-radius: 8px;
+      }
+    }
+
+    .member2 {
+      gap: 20px;
+    }
+
+    .member2 button {
+      font-weight: 400;
+      font-size: 18px;
+      height: 45px;
+      width: 200px;
+      border: none;
+    }
+
+    .worldmap img {
+      align-items: center;
+      display: flex;
+      float: right;
+      position: absolute;
+      z-index: 3;
+    }
+
+
+    .member2 button:hover {
+      background-color: bisque;
+    }
+
+
+    .member {
+      margin-top: 30px;
+      height: 234px;
+      width: 1036px;
+      border: none;
+      border-radius: 32px;
+      background: #761BEC;
+      background: linear-gradient(90deg, rgba(118, 27, 236, 1) 0%, rgba(255, 96, 96, 1) 100%);
+    }
+
+
+    @media (max-width: 991px) {
+      .member {
+        height: 270px;
+      }
+
+      .member1 h2 {
+        font-size: 25px
+      }
+
+      .member2 button {
+        font-weight: 500;
+        font-size: 12px;
+        height: 40px;
+        width: 149px;
+      }
+
+      .mobileholder img {
+        height: 270px;
+      }
+
+    }
+
+    @media (max-width: 768px) {
+      .mobileholder img {
+        display: none;
+      }
+
+      .worldmap img {
+        height: 15em;
+        right: 3px;
+      }
+
+      .member2 button {
+        height: 45px;
+        position: relative;
+        bottom: 30px;
+        width: 190px;
+      }
+
+
+      .contbtn {
+        margin-left: 80px;
+      }
+
+    }
+
+    @media (max-width: 576px) {
+
+      .member {
+        display: flex;
+        width: auto;
+        height: 250px;
+      }
+
+      .member1 h2 {
+        font-size: 20px
+      }
+
+
+      .contbtn {
+        margin-left: 40px;
+      }
+    }
+
+    @media (max-width: 500px) {
+
+      .member {
+        display: flex;
+        width: auto;
+        height: 250px;
+      }
+
+      .member2 button {
+        height: 40px;
+        position: relative;
+        bottom: 30px;
+        gap: 10px;
+        width: 160px;
+      }
+
+    }
+
+    @media (max-width: 430px) {
+
+      .member2 {
+        gap: 10px;
+      }
+
+      .member2 button {
+        height: 40px;
+        position: relative;
+        bottom: 40px;
+        width: auto;
+      }
+
+    }
+
+    @media (max-width: 768px) {
+      .serv {
+        padding-left: 30px;
+      }
+
+      .pages {
+        padding-left: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><img src="/new/assets/resources/logowithoutbg.png"
+          class="img-fluid" style="max-width: 80px;" alt="logo_image"></a>
+      <h1 class="logo-text mt-3" title="All India Drivers Munetra Kazhagam">AIDRMK</h1>
+      <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="bar top-bar"></span>
+        <span class="bar middle-bar"></span>
+        <span class="bar bottom-bar"></span>
+      </button>
+
+
+      <div class="collapse navbar-collapse justify-content-between " id="navbarNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="/new/index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="/new/gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="/new/aboutus.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="/new/benifits.html">Benefits</a></li>
+          <li class="nav-item"><a class="nav-link" href="/new/govtscheme.html">Government Scheme</a></li>
+          <li class="nav-item"><a class="nav-link" href="/new/legalissue.html">Legal issue</a></li>
+          <li class="nav-item"><a class="nav-link" href="/new/pricing.html">Membership</a></li>
+          <li class="nav-item"><a class="nav-link" href="/new/contactus.html">Contact Us</a></li>
+        </ul>
+        <div class="d-none d-lg-flex gap-2">
+          <a href="login.php"><button class="btn btn-login px-4">Login</button></a>
+          <a href="signin.php"><button class="btn btn-signup px-4">Sign up</button></a>
+        </div>
+
+        <div class="d-lg-none btns-mobile ">
+          <a href="login.php"><button class="btn btn-login w-50">Login</button></a>
+          <a href="signin.php"><button class="btn btn-signup w-50">Sign up</button></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+
+  <div class="abtus text-center p-4 ">
+    <h2>Central Government Schemes</h2>
+
+  </div>
+
+  <div class="container my-5">
+    <div class="row">
+  <div class="container">
+    <h3 class="mb-4">Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)</h3>
+
+    <h5 class="section-title">Eligibility</h5>
+    <ul class="custom-list">
+      <li>Those living in scheduled caste and scheduled tribe households.</li>
+      <li>Families with no male member aged 16 to 59 years.</li>
+      <li>Beggars and those surviving on alms.</li>
+    </ul>
+
+    <h5 class="section-title">Benefits</h5>
+    <ul class="custom-list">
+      <li>Health coverage of ₹5 lakhs per family per year for secondary and tertiary care hospitalization free of cost.</li>
+    </ul>
+  </div>
+    </div>
+  </div>
+
+
+  <div class="container member  mx-auto d-flex">
+    <div class="worldmap"><img src="/assets/resources/About Us/World Map 1.png" alt=""></div>
+    <div class="container">
+      <div class="d-flex flex-wrap mt-5 flex-lg-row">
+        <div class="col-lg-6 col-md-12 p-4 member1" style="z-index: 2;">
+          <h2 style="color: aliceblue;">Join the movement for driver rights and welfare.</h2>
+          <br>
+        </div>
+
+        <div class="col-lg-6 col-md-12 mt-5 member2 mx-auto d-flex" style="z-index: 3;">
+          <a href="pricing.html"><button type="button" class="btn btn-light">Become a Member ➞</button></a>
+
+          <a href="contactus.html"><button type="button " class="btn btn-light contbtn">Contact Us ➞</button></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <footer class="bg-dark text-white pt-5 mt-5 pb-4  ">
+  <div class=" container text-md-left">
+    <div class="d-flex flex-wrap flex-lg-row text-md-left">
+
+      <!-- Company Info -->
+      <div class="col-md-4 col-lg-4 col-xl-4 p-4 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold">
+          <img src="/new/assets/resources/logowithoutbg.png" class="icon11 me-2" alt=""> AIDRMK
+        </h5>
+        <p class="" style="font-size: 14px;">
+          All India Drivers Munetra Kazhagam. At All India Drivers Munetra Kazhagam (AIDRMK), we are dedicated to
+          enriching the lives and livelihoods of India's hardworking drivers. Our mission is deeply rooted in the
+          inspiring words of the late Dr. A.P.J. Abdul Kalam.
+
+        </p>
+        <div class="mt-3">
+          <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-white me-3"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div class="col-md-2 col-lg-2 col-xl-2  mx-auto mt-3 serv">
+        <h6 class=" mb-4 font-weight-bold">Service</h6>
+        <!-- <p><a href="#" class="text-white text-decoration-none" style="font-size: 12px;">Website Development</a></p>
+        <p><a href="#" class="text-white text-decoration-none" style="font-size: 12px;">Digital Marketing</a></p> -->
+        <p><a href="/new/benifits.html" class="text-white text-decoration-none" style="font-size: 12px;">Benefits</a>
+        </p>
+        <p><a href="/new/govtscheme.html" class="text-white text-decoration-none" style="font-size: 12px;">Government
+            Scheme</a></p>
+        <p><a href="/new/legalissue.html" class="text-white text-decoration-none" style="font-size: 12px;">Legal
+            issue</a></p>
+      </div>
+
+      <!-- Pages -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3 pages">
+        <h6 class=" mb-4 font-weight-bold">Pages</h6>
+        <p><a href="index.html" class="text-white text-decoration-none" style="font-size: 12px;">Home it work</a></p>
+        <p><a href="aboutus.html" class="text-white text-decoration-none" style="font-size: 12px;">About us</a></p>
+        <p><a href="#" class="text-white text-decoration-none" style="font-size: 12px;">Blog</a></p>
+        <p><a href="contactus.html" class="text-white text-decoration-none" style="font-size: 12px;">Contact us</a></p>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-2 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h6 class="mb-4 font-weight-bold">Contact</h6>
+        <p style="font-size: 12px;"><span><i class="fas fa-phone-alt me-2"></i></span>Cell :9841069775, Office:
+          044-22470011</p>
+        <p style="font-size: 12px;"><i class="fas fa-envelope me-2"></i>allindiadrivers@gmail.com</p>
+        <p style="font-size: 12px;"><i class="fas fa-map-marker-alt me-2"></i>No.30, Medavakkam Main Road, Keelkattalai,
+          Chennai 600 117.
+        </p>
+      </div>
+
+    </div>
+    </div>
+  </footer>
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const toggler = document.querySelector(".custom-toggler");
+    const collapse = document.getElementById("navbarNav");
+
+    toggler.addEventListener("click", function () {
+      this.classList.toggle("active");
+    });
+
+    // Optional: reset when nav collapses
+    collapse.addEventListener("hidden.bs.collapse", function () {
+      toggler.classList.remove("active");
+    });
+  });
+</script>
+
+</html>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us!</title>
+
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      /* background: radial-gradient(farthest-corner at 45px 100px, rgba(255, 0, 0, 0.737) 60%, rgba(255, 255, 0, 0.775) 75%); */
+    }
+
+    /* body {
+      background: #f8f9fa;
+    } */
+    .gallery-item {
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.03);
+    }
+
+    .gallery img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .carousel-item {
+      text-align: center !important;
+      max-width: 100vw !important;
+    max-height: 50vw !important;
+
+    }
+
+    .carousel-item img {
+      object-fit: contain;
+      max-width: 80vw;
+      height: 40vw ;
+    }
+
+    .carousel-caption {
+      margin-top: 0px !important;
+      background-color: #744EC5;
+      color: white;
+      min-height: 150px ;
+      font-size: 16px;
+      border-radius: 4px;
+      text-align: justify;
+      padding:25px 12px;
+    }
+  </style>
+</head>
+
+<body>
+
+
+
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><img src="assets/resources/logowithoutbg.png"
+          class="img-fluid" style="max-width: 80px;" alt="logo_image"></a>
+      <h1 class="logo-text mt-3" title="All India Drivers Munetra Kazhagam">AIDRMK</h1>
+      <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="bar top-bar"></span>
+        <span class="bar middle-bar"></span>
+        <span class="bar bottom-bar"></span>
+      </button>
+
+
+      <div class="collapse navbar-collapse justify-content-between " id="navbarNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="benifits.html">Benefits</a></li>
+          <li class="nav-item"><a class="nav-link" href="govtscheme.html">Government Scheme</a></li>
+          <li class="nav-item"><a class="nav-link" href="legalissue.html">Legal issue</a></li>
+          <li class="nav-item"><a class="nav-link" href="pricing.html">Membership</a></li>
+          <li class="nav-item"><a class="nav-link" href="contactus.html">Contact Us</a></li>
+        </ul>
+        <div class="d-none d-lg-flex gap-2">
+          <a href="login.php"><button class="btn btn-login px-4">Login</button></a>
+          <a href="signin.php"><button class="btn btn-signup px-4">Sign up</button></a>
+        </div>
+
+        <div class="d-lg-none btns-mobile ">
+          <a href="login.php"><button class="btn btn-login w-50">Login</button></a>
+          <a href="signin.php"><button class="btn btn-signup w-50">Sign up</button></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+
+  <div class="abtus text-center p-1 ">
+    <h2>Gallery</h2>
+    <!-- <p>Home > Gallery</p> -->
+  </div>
+
+  <div id="carouselExampleDark" class="carousel carousel-dark slide pt-3" data-bs-ride="carousel">
+    <!-- <div class="carousel-indicators ">
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="3" aria-label="Slide 4"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="4" aria-label="Slide 5"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="5" aria-label="Slide 6"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="6" aria-label="Slide 7"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="7" aria-label="Slide 8"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="8" aria-label="Slide 9"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="9" aria-label="Slide 10"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="10" aria-label="Slide 11"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="11" aria-label="Slide 12"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="12" aria-label="Slide 13"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="13" aria-label="Slide 14"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="14" aria-label="Slide 15"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="15" aria-label="Slide 16"></button>
+
+    </div> -->
+    <div class="carousel-inner text-center">
+      <div class="carousel-item active" data-bs-interval="8000">
+   
+        <img src="assets/resources/gallery/potr1.png" width="350px" height="350px" class="mx-auto mb-4 d-block " alt="...">
+        
+        <div class="carousel-caption d-none d-md-block">
+          <h5>AIDRMK - All India Drivers Munnatra Gazhagam </h5>
+          <p>All India Drivers Munnatra Gazhagam is an idealist group, striving for working people's power like all type of the drivers to equality and trying for democracy in reality. With these objects in mind All India Drivers  Munnatra Gazhagam is started a          number of development programs in the drivers and their families in Tamil Nadu state.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/sqr1.png" class="mx-auto d-block"  width="450px" height="350px"  alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <!-- <h5>Second slide label</h5> -->
+          <p> The helpless rural poor continue to live under economic, social and cultural subjugation. Efforts are  being made to improve the conditions of the downtrodden in an efficient and effective manner through socioeconomic and collective co-operative programes.
+          </p>
+        </div>
+      </div>
+
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/lands5.png" class="mx-auto d-block"  width="550px" height="450px"  alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>DRUG AWARENESS COUNSELLING AND ASSISTANCE</h5>
+          <p>
+            India Drivers Munnatra Gazhagam has initiated the drug awareness program by involving the risk in the conduct of the programs.
+            In order to strengthen the activities of the counseling and to elicit participation of the drivers for the activities of the centre, an executive committee was constituted with subject experts and with members drawn from the local area. Chennai District has a population of 75,00,000 people.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/sqr2.png" class="mx-auto d-block"  width="450px" height="450px"  alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Free Medical Aid Camp</h5>
+          <p>The principle of the community health program is to strengthen the ability of individuals and communities to control their own health, analyze their own problems and decide their own solutions.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/lands2.png" class="mx-auto d-block"  width="550px" height="550px"  alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>"Help for Poors" Program </h5>
+          <p>
+            The older auto drivers and other driver families are seeking more problems day to day. They have no financial background, and any other
+            government aids. Hence our India Drivers Munnatra Gazhagam has conducted the "Help for Poors" program in this year. Nearly 1000    families to got the benefit for this program. We give cash sum of Rs.500/- (Rupees five hundred only) in one family.</p>
+        </div>
+      </div>
+
+
+
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/lands3.png" class="mx-auto d-block"  width="450px" height="450px"  alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>EYE CAMP</h5>
+          <p>The Eye Camp is conducted at Chennai. The Doctors and specialist examined dirvers and their family members 221 persons out of 221., 50 persons were selected for cataract eye operations. 47 cases were success, 3 cases were unfit for operation due to inability. India Drivers Munnatra Gazhagam has obained good appreciation in this aspect and has decided to continue in the proceeding years.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/sqr5.png" class="mx-auto d-block"  width="450px" height="450px"  alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Road Safety Program</h5>
+          <p>It is well aware to all that many road accidents are occurring day to day. At present it is increased high due to many reasons. But the main reasons are road users and the vehicle drivers. In order to prevent and reduce such road accidents we have launched a         program on Road Safety at South Chennai. In this field to educate the participant about the Road Safetv proaram. the resource persons were invited to educate them about the self-education, self-orienation, self-direction, self-mobilization and activation. The drivers are the end and principle, means the motive for and direction of change. It is the drivers who will have to ultimately shoulder the responsiblities.
+          </p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/sqr6.png" class="mx-auto d-block"  width="450px" height="450px"  alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>State and District, Executive Meeting</h5>
+          <p>All India Drivers Munnatra Gazhagam has its State and District Executives Meeting held on 27.10.2009 at Kovilambakkam, Chennai. Mr.
+            M.S.Padmanaban, The Founder and President welcome all the members and discussed the past activities, trends,
+            impacts, merits, needul impacts, transference of income and expenditure and its realities for the effective
+            of
+            future involvements.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/lands4.png" class="mx-auto d-block"  width="450px" height="450px"  alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <!-- <h5>Third slide label</h5> -->
+          <p>Driver's participation in every respect is important. All India Drivers Munnatra Gazhagam involves communities in varying degree in the planning and execution of the programs with the expectation that they would ultimately manage them at their own.The progress of the programs implemented </p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/sqr7.png" class="mx-auto d-block"  width="450px" height="450px"  alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Education Help to Driver's Children</h5>
+          <p>The poor students like driver's children who are interested to study are suffering lot due to the books. In order to encourage them we have distributed the same. There are 50 poor students benefitted through this program. Since 2007 we have distributing fees, free books to the poor students of the school around the Tamilnadu.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/sqr4.png" class="mx-auto d-block"  width="450px" height="450px"  alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>EYE CAMP</h5>
+          <p>The Eye Camp is conducted at Chennai. The Doctors and specialist examined dirvers and their family members 221 persons out of 221., 50 persons were selected for cataract eye operations. 47 cases were success, 3 cases were unfit for operation due to inability. India Drivers Munnatra Gazhagam has obained good appreciation in this aspect and has decided to continue in the proceeding years.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/sqr3.png" class="mx-auto d-block"  width="450px" height="450px"  alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>"Help for Poors" Program </h5>
+          <p>
+            The older auto drivers and other driver families are seeking more problems day to day. They have no financial background, and any other
+            government aids. Hence our India Drivers Munnatra Gazhagam has conducted the "Help for Poors" program in this year. Nearly 1000       families to got the benefit for this program. We give cash sum of Rs.500/- (Rupees five hundred only) in one family.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/sqr8.png" width="450px" height="450px" class="mx-auto d-block mb-3" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Fundamental need for drivers</h5>
+          <p>The fundamental need in India today is that drivers should organize themselves in all developmental efforts like recognizing initiating and solving the exisiting problem whenever and wherever necessary. They can fulfill most of the basic reqirements and make development through self-discovery, self-awareness prevailing traffic rules. Near about 375 people and 55 drivers were participated and acquired the knowledge to avoid the road accidents.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/sqr9.png" class="mx-auto d-block"  width="450px" height="450px"  alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <!-- <h5>Second slide label</h5> -->
+          <p> The resource persons were invited to educate them about the self-education, self-orienation, self-direction, self-mobilization and activation. The drivers are the end and principle, means the motive for and direction of change. It is the drivers who will have to ultimately shoulder the responsiblities.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="8000">
+        <img src="assets/resources/gallery/potr2.png" class="mx-auto d-block"  width="450px" height="450px"  alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>AIDRMK</h5>
+          <p> All India Drivers Munnatra Gazhagam has extended the grateful to all staff and executives, higher officials of local authorities, state as well as central government and private sectors, volunteers, stake holders, who has highly contributed their valuable
+            thoughts and immeasurable labours, to bring out radical change, in all grounds of human development and peaceful journey.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+
+
+  <footer class="container-fluid bg-dark text-white pt-5 mt-5 pb-4">
+    <div class="container text-md-left">
+      <div class="d-flex flex-wrap flex-lg-row text-md-left">
+
+        <!-- Company Info -->
+        <div class="col-md-4 col-lg-4 col-xl-4 p-4 mx-auto mt-3">
+          <h5 class="text-uppercase mb-4 font-weight-bold">
+            <img src="assets/resources/logowithoutbg.png" class="icon11 me-2" alt="">AIDRMK
+          </h5>
+          <p class="" style="font-size: 14px;">
+            All India Drivers Munetra Kazhagam. At All India Drivers Munetra Kazhagam (AIDRMK), we are dedicated to
+            enriching the lives and livelihoods of India's hardworking drivers. Our mission is deeply rooted in the
+            inspiring words of the late Dr. A.P.J. Abdul Kalam.
+
+          </p>
+          <div class="mt-3">
+            <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-white me-3"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Services -->
+        <div class="col-md-2 col-lg-2 col-xl-2  mx-auto mt-3 serv">
+          <h6 class=" mb-4 font-weight-bold">Service</h6>
+          <!-- <p><a href="#" class="text-white text-decoration-none" style="font-size: 12px;">Website Development</a></p>
+        <p><a href="#" class="text-white text-decoration-none" style="font-size: 12px;">Digital Marketing</a></p> -->
+           <p><a href="new/benifits.html" class="text-white text-decoration-none" style="font-size: 12px;">Benefits</a></p>
+        <p><a href="/new/govtscheme.html" class="text-white text-decoration-none" style="font-size: 12px;">Government Scheme</a></p>
+       <p><a href="/new/legalissue.html" class="text-white text-decoration-none" style="font-size: 12px;">Legal issue</a></p>
+        </div>
+
+        <!-- Pages -->
+        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3 pages">
+          <h6 class=" mb-4 font-weight-bold">Pages</h6>
+          <p><a href="index.html" class="text-white text-decoration-none" style="font-size: 12px;">Home it work</a></p>
+          <p><a href="aboutus.html" class="text-white text-decoration-none" style="font-size: 12px;">About us</a></p>
+          <p><a href="#" class="text-white text-decoration-none" style="font-size: 12px;">Blog</a></p>
+          <p><a href="contactus.html" class="text-white text-decoration-none" style="font-size: 12px;">Contact us</a>
+          </p>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-md-2 col-lg-3 col-xl-3 mx-auto mt-3">
+          <h6 class="mb-4 font-weight-bold">Contact</h6>
+          <p style="font-size: 12px;"><span><i class="fas fa-phone-alt me-2"></i></span>Cell :9841069775, Office:
+            044-22470011</p>
+          <p style="font-size: 12px;"><i class="fas fa-envelope me-2"></i>allindiadrivers@gmail.com</p>
+          <p style="font-size: 12px;"><i class="fas fa-map-marker-alt me-2"></i>No.30, Medavakkam Main Road,
+            Keelkattalai, Chennai 600 117.
+          </p>
+        </div>
+
+      </div>
+    </div>
+    </div>
+  </footer>
+
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const toggler = document.querySelector(".custom-toggler");
+    const collapse = document.getElementById("navbarNav");
+
+    toggler.addEventListener("click", function () {
+      this.classList.toggle("active");
+    });
+
+    // Optional: reset when nav collapses
+    collapse.addEventListener("hidden.bs.collapse", function () {
+      toggler.classList.remove("active");
+    });
+  });
+
+  document.querySelectorAll('.gallery-item img').forEach(img => {
+    img.addEventListener('click', () => {
+      const modalHTML = `
+        <div class="modal fade" id="lightboxModal" tabindex="-1">
+          <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content bg-transparent border-0">
+              <img src="${img.src}" class="img-fluid rounded">
+            </div>
+          </div>
+        </div>`;
+      document.body.insertAdjacentHTML('beforeend', modalHTML);
+      const modal = new bootstrap.Modal(document.getElementById('lightboxModal'));
+      modal.show();
+      document.getElementById('lightboxModal').addEventListener('hidden.bs.modal', () => {
+        document.getElementById('lightboxModal').remove();
+      });
+    });
+  });
+</script>
+
+</html>
